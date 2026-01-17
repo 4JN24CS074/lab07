@@ -1,3 +1,6 @@
+git config --global user.name 4JN24CS074
+git config --global user.email likithagadade2006@gmail.com
+
 git init
 
 git add abc.c
@@ -12,3 +15,4 @@ git tag v2.0
 
 git show v1.0
 git show v2.0
+
