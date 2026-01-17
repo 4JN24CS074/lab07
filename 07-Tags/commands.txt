@@ -1,0 +1,14 @@
+git init
+
+git add abc.c
+git commit -m "abc.c program written"
+
+git tag v1.0
+
+git add abc.c
+git commit -m "program updated"
+
+git tag v2.0
+
+git show v1.0
+git show v2.0
